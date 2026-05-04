@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="next">Next</string>
+    <string name="score_default">Score: 0</string>
+    <string name="score_text">Score: %1$d</string>
+    <string name="quiz_finished">Quiz Finished!</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="select_option" />
+</resources>
